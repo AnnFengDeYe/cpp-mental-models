@@ -121,5 +121,5 @@ cmake --build build
 
 如有任何问题或建议，欢迎在我的 YouTube 或 Bilibili 视频下留言。
 
-- **YouTube**: [安枫的叶](https://www.youtube.com/@%E5%AE%89%E6%9E%AB%E7%9A%84%E5%8F%B6)
+- **YouTube**: [安枫的叶](https://www.youtube.com/@annfeng-daniel)
 - **Bilibili**: [安枫的叶](https://b23.tv/DglKNYp)
