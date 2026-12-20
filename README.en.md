@@ -125,5 +125,5 @@ Feel free to star ⭐ this repository if you find it helpful!
 
 If you have any questions or suggestions, please leave a comment on my YouTube or Bilibili videos.
 
-- **YouTube**: [安枫的叶](https://www.youtube.com/@%E5%AE%89%E6%9E%AB%E7%9A%84%E5%8F%B6)
+- **YouTube**: [安枫的叶](https://www.youtube.com/@annfeng-daniel)
 - **Bilibili**: [安枫的叶](https://b23.tv/DglKNYp)
