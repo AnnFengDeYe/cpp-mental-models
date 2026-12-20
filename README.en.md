@@ -9,7 +9,7 @@
 
 This repository is a modular learning and hands-on guide for C/C++, designed to demystify core language mechanics and underlying system-level principles through minimal runnable examples, intuitive mental models (physical analogies), and a unified CMake build system.
 
-## 💡 Design Philosophy
+## Design Philosophy
 
 The Tao of C++ lies not in accumulation, but in integration.
 
@@ -35,7 +35,7 @@ This repository aims to assist learners in constructing a robust mental framewor
 
   Through these minimalist physical scenarios and code examples, this project aims to help more learners construct a solid C/C++ system framework and grasp its core design philosophy.
 
-## 📚 Contents
+## Contents
 
 ### C/C++ Series
 
@@ -56,7 +56,7 @@ This repository aims to assist learners in constructing a robust mental framewor
 
 ---
 
-## 📖 Learning Path
+## Learning Path
 
 For optimal learning experience, follow this suggested order:
 
@@ -66,7 +66,7 @@ For optimal learning experience, follow this suggested order:
 4. type-aliases / smart-pointers / build-type (can learn in any order)
 5. callable-objects / namespaces (can learn in any order)
 
-## 🏗️ Project Structure 
+## Project Structure 
 
 This project uses a global CMake architecture, cleanly separating source code from build artifacts:
 
@@ -79,11 +79,11 @@ Cpp-Mental-Models/
 │   ├── move-semantics/
 │   ├── build-type/
 │   └── ...
-├── bin/                 # 📦 Generated after build: Unified output for all executables (Git ignored)
-└── lib/                 # 📦 Generated after build: Unified output for all libraries (Git ignored)
+├── bin/                 # Generated after build: Unified output for all executables (Git ignored)
+└── lib/                 # Generated after build: Unified output for all libraries (Git ignored)
 ```
 
-## 🚀 Quick Start
+## Quick Start
 
 **Prerequisites:** CMake 3.15+ and a C++20 compatible compiler.
 
@@ -95,7 +95,7 @@ It is recommended to use **CLion** or **VS Code** (with the CMake Tools extensio
 2. The IDE will automatically detect and parse the **CMakeLists.txt** file in the root directory (If not triggered automatically, please manually reload the CMake project).
 3. Wait until the CMake parsing is completely finished. You can then open the source code of each module and directly click the green run button next to the main function to see the execution results. Alternatively, you can select a specific target with the module prefix (e.g., `oop_demo1_inheritance_polymorphism`) from the Run/Debug Target drop-down menu and click Run.
 
-> **💡 Pro Tip**: Always run the code via the generated CMake Targets! Avoid using single-file run shortcuts next to the `main()` function, as they will bypass standard CMake linkage and cause `Undefined symbols` errors.
+> **Pro Tip**: Always run the code via the generated CMake Targets! Avoid using single-file run shortcuts next to the `main()` function, as they will bypass standard CMake linkage and cause `Undefined symbols` errors.
 
 
 ### Option 2: Command Line 
@@ -111,17 +111,11 @@ cmake --build build
 ./bin/oop_demo1_inheritance_polymorphism
 ```
 
+## Contributing
 
-## 📄 License
+Feel free to star this repository if you find it helpful!
 
-This project is licensed under the [MIT License](LICENSE).
-
-
-## 🤝 Contributing
-
-Feel free to star ⭐ this repository if you find it helpful!
-
-## 📧 Contact
+## Contact
 
 If you have any questions or suggestions, please leave a comment on my YouTube or Bilibili videos.
 
