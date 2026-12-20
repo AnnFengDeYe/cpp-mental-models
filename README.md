@@ -107,13 +107,11 @@ cmake --build build
 ./bin/oop_demo1_inheritance_polymorphism
 ```
 
-## 贡献
-
-如果觉得有帮助，欢迎点个 star！
-
 ## 联系方式
 
 如有任何问题或建议，欢迎在我的 YouTube 或 Bilibili 视频下留言。
 
 - **YouTube**: [安枫的叶](https://www.youtube.com/@annfeng-daniel)
 - **Bilibili**: [安枫的叶](https://b23.tv/DglKNYp)
+
+如果觉得有帮助，欢迎点个 star！
