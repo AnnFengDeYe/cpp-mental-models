@@ -9,6 +9,10 @@ set(CMAKE_EXPORT_COMPILE_COMMANDS ON)
 include(CTest)
 set(CPP_MENTAL_MODELS_BUILD_TESTING ${BUILD_TESTING})
 
+# The benchmark demos download Eigen and Google Benchmark at configure time.
+# Turn this off to configure without network access; those demos are skipped.
+option(CPP_MENTAL_MODELS_FETCH_DEPS "Download Eigen and Google Benchmark for the benchmark demos" ON)
+
 
 set(CMAKE_RUNTIME_OUTPUT_DIRECTORY ${CMAKE_SOURCE_DIR}/bin)
 set(CMAKE_LIBRARY_OUTPUT_DIRECTORY ${CMAKE_SOURCE_DIR}/lib)
