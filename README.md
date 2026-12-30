@@ -7,7 +7,7 @@
 
 中文 | [English](README.en.md)
 
-本仓库是一个模块化的 C/C++ 学习与实践指南，旨在通过可运行的精简示例、直观的心智模型（物理类比）以及统一的 CMake 构建系统，深度解析 C/C++ 的核心语言机制与系统级底层原理。
+本仓库是一个模块化的 C/C++ 进阶学习与实践指南，旨在通过可运行的精简示例、直观的心智模型（物理类比）以及统一的 CMake 构建系统，深度解析 C/C++ 的核心语言机制与系统级底层原理。
 
 ## 设计理念
 
@@ -45,7 +45,7 @@ C++ 之道，不在于多，而在于通。
 | **memory-segmentation** | C++ 的内存布局或内存分段 | 无 | [链接](https://www.youtube.com/watch?v=rUAGJAhmpDg) | [链接](https://www.bilibili.com/video/BV1Sepyz7ECL) |
 | **move-semantics** | C++ 的左值、右值和移动语义 | 无 | [链接](https://www.youtube.com/watch?v=ywFJ-17n_sY) | [链接](https://www.bilibili.com/video/BV17ce7zLEzu) |
 | **dynamic-static-libs** | C/C++ 程序从编译到运行的全生命周期 | memory-segmentation | [链接](https://www.youtube.com/watch?v=Xm-feSXlLVk) | [链接](https://www.bilibili.com/video/BV1Bw1qB1EwU) |
-| **oop** | 类的契约与行为、继承与多态、虚函数表机制，以及零之法则/五之法则 | memory-segmentation, move-semantics | [链接]() | [链接]() |
+| **oop** | 类的契约与行为、继承与多态、虚函数表机制，以及零之法则/五之法则 | memory-segmentation, move-semantics | [链接]() | [链接](https://www.bilibili.com/video/BV1TScZzFEaP) |
 | **type-aliases** | C++ 类型别名 | clockwise-spiral, dynamic-static-libs | [链接](https://www.youtube.com/watch?v=ezqmozV3p0M) | [链接](https://www.bilibili.com/video/BV1VWqvB5ELX) |
 | **smart-pointers** | C++ 智能指针 | memory-segmentation, move-semantics | [链接](https://www.youtube.com/watch?v=l1RRedJbk5k) | [链接](https://www.bilibili.com/video/BV1ajWyzXEpj) |
 | **callable-objects** | 函数的超进化 从面向过程的回调、仿函数至函数式编程与万能引用的可调用对象全解析 | move-semantics, type-aliases, dynamic-static-libs | [链接](https://www.youtube.com/watch?v=K2QZncoUdLk) | [链接](https://www.bilibili.com/video/BV1F8zNB1EZk) |
@@ -83,6 +83,8 @@ Cpp-Mental-Models/
 ## 快速开始
 
 本项目要求 **CMake 3.15+** 及支持 **C++20** 的编译器。
+
+首次配置需要联网：build-type 模块会通过 FetchContent 下载 Eigen 与 Google Benchmark。无法联网时，可在配置命令后加上 `-DCPP_MENTAL_MODELS_FETCH_DEPS=OFF`，跳过依赖这两个库的示例。
 
 ### 方法一：IDE 一键运行（强烈推荐）
 

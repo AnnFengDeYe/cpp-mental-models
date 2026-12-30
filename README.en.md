@@ -7,7 +7,7 @@
 
 [中文](README.md) | English
 
-This repository is a modular learning and hands-on guide for C/C++, designed to demystify core language mechanics and underlying system-level principles through minimal runnable examples, intuitive mental models (physical analogies), and a unified CMake build system.
+This repository is a modular, advanced learning and hands-on guide for C/C++, designed to demystify core language mechanics and underlying system-level principles through minimal runnable examples, intuitive mental models (physical analogies), and a unified CMake build system.
 
 ## Design Philosophy
 
@@ -47,7 +47,7 @@ This repository aims to assist learners in constructing a robust mental framewor
 | **memory-segmentation** | Introduction to C++ memory layout and memory segmentation | None | [Link](https://www.youtube.com/watch?v=rUAGJAhmpDg) | [Link](https://www.bilibili.com/video/BV1Sepyz7ECL) |
 | **move-semantics** | Introduction to lvalues, rvalues, and move semantics in C++ | None | [Link](https://www.youtube.com/watch?v=ywFJ-17n_sY) | [Link](https://www.bilibili.com/video/BV17ce7zLEzu) |
 | **dynamic-static-libs** | Complete lifecycle of C/C++ programs from compilation to runtime | memory-segmentation | [Link](https://www.youtube.com/watch?v=Xm-feSXlLVk) | [Link](https://www.bilibili.com/video/BV1Bw1qB1EwU) |
-| **oop** | Class contracts and behaviors, inheritance and polymorphism, virtual function tables, and the Rule of Zero/Five | memory-segmentation, move-semantics | [Link]() | [Link]() |
+| **oop** | Class contracts and behaviors, inheritance and polymorphism, virtual function tables, and the Rule of Zero/Five | memory-segmentation, move-semantics | [Link]() | [Link](https://www.bilibili.com/video/BV1TScZzFEaP) |
 | **type-aliases** | Introduction to type aliases in C++ | clockwise-spiral, dynamic-static-libs | [Link](https://www.youtube.com/watch?v=ezqmozV3p0M) | [Link](https://www.bilibili.com/video/BV1VWqvB5ELX) |
 | **smart-pointers** | Introduction to C++ smart pointers | memory-segmentation, move-semantics | [Link](https://www.youtube.com/watch?v=l1RRedJbk5k) | [Link](https://www.bilibili.com/video/BV1ajWyzXEpj) |
 | **callable-objects** | Evolution of callables: from C callbacks and functors to functional programming and universal references | move-semantics, type-aliases, dynamic-static-libs | [Link](https://www.youtube.com/watch?v=K2QZncoUdLk) | [Link](https://www.bilibili.com/video/BV1F8zNB1EZk) |
@@ -86,6 +86,8 @@ Cpp-Mental-Models/
 ## Quick Start
 
 **Prerequisites:** CMake 3.15+ and a C++20 compatible compiler.
+
+The first configure needs network access: the build-type module downloads Eigen and Google Benchmark through FetchContent. If you are offline, add `-DCPP_MENTAL_MODELS_FETCH_DEPS=OFF` to the configure command to skip the demos that depend on them.
 
 ### Option 1: IDE (Highly Recommended)
 
