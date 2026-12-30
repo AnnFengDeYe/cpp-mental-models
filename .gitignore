@@ -26,10 +26,10 @@ _deps/
 
 # Ignore common build directory names
 build/
-build-*/
-out/
-bin/
-lib/
+/build-*/
+/out/
+/bin/
+/lib/
 cmake-build-*/
 
 # =========================
@@ -50,6 +50,3 @@ cmake-build-release/
 .DS_Store
 .AppleDouble
 .LSOverride
-
-
-!modules/build-type/
