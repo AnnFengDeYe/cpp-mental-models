@@ -10,7 +10,7 @@ struct GoodNode {
 
     explicit GoodNode(std::string  n) : name(std::move(n)) { std::cout << "节点 " << name << " 已创建\n"; }
     ~GoodNode() { std::cout << "节点 " << name << " 已销毁\n"; }
-};  
+};
 
 void demonstrate_solution() {
     std::cout << "\n--- 使用 weak_ptr 打破循环引用 ---\n";
