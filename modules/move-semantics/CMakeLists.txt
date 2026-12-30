@@ -12,6 +12,11 @@ foreach(CPP_FILE ${SOURCE_FILES})
     add_executable(${TARGET_NAME} ${CPP_FILE})
     add_demo_test(${TARGET_NAME})
 
+    # This module is built as C++14 on purpose. Since C++17 the language itself
+    # elides the copy of a returned temporary, so -fno-elide-constructors could
+    # no longer show the copy constructor calls that main5 demonstrates.
+    set_target_properties(${TARGET_NAME} PROPERTIES CXX_STANDARD 14)
+
     if(CMAKE_CXX_COMPILER_ID MATCHES "GNU|Clang")
         target_compile_options(${TARGET_NAME} PRIVATE -fno-elide-constructors)
     elseif(MSVC)
