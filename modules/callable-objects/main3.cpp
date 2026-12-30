@@ -1,6 +1,5 @@
 #include <iostream>
 #include <vector>
-using namespace std;
 
 using CallbackHandler = void(*)(int value, void* context);
 

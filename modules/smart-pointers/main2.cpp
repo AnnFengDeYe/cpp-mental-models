@@ -10,7 +10,7 @@ public:
         std::cout << name_ << " (Car 构造函数)\n";
     }
     ~Car() {
-        std::cout << "" << name_ << "没啦 (Car 析构函数)\n";
+        std::cout << name_ << "没啦 (Car 析构函数)\n";
     }
     void drive() const {
         std::cout << "驾驶 " << name_ << " 出发！\n";

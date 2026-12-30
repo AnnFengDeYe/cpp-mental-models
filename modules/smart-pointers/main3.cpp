@@ -26,14 +26,14 @@ void demo_shared_ptr() {
     std::cout << "3. 乘客 C 上车后，当前引用计数: " << late_passenger_c.use_count() << "\n\n";
 
     std::cout << "--- 乘客开始下车 ---\n";
-    std::cout << "乘客 A 下车...\n";
+    std::cout << "乘客 B 下车...\n";
     passengers.pop_back();
-    std::cout << "4. 乘客 A 下车后，当前引用计数: " << dispatch_center.use_count() << "\n";
+    std::cout << "4. 乘客 B 下车后，当前引用计数: " << dispatch_center.use_count() << "\n";
     std::cout << "乘客 C 也下车了...\n";
     late_passenger_c = nullptr; // 再次赋值，使其放弃拥有权
     std::cout << "5. 乘客 C 下车后，当前引用计数: " << dispatch_center.use_count() << "\n";
 
-    std::cout << "乘客 B 下车...\n";
+    std::cout << "乘客 A 下车...\n";
     passengers.pop_back();
     std::cout << "6. 所有乘客都已下车，但调度中心仍在，当前引用计数: " << dispatch_center.use_count() << "\n";
 

@@ -8,5 +8,5 @@ int main() {
     auto *pa = &a, *pb = &b, *pc = &c;
     std::cout << "address of variable a: "<< pa << std::endl;
     std::cout << "address of variable b: "<< pb << std::endl;
-    std::cout << "address of variable c: "<< pa << std::endl;
+    std::cout << "address of variable c: "<< pc << std::endl;
 }

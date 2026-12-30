@@ -1,6 +1,5 @@
 #include <iostream>
 #include <string>
-#include <vector>
 #include <utility> // 必须包含 <utility> 才能使用 std::move
 
 int main() {

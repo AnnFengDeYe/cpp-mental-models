@@ -1,7 +1,6 @@
 #include <iostream>
 #include <string>
 #include <memory>
-#include <thread>
 #include <utility>
 
 class Car {
@@ -12,7 +11,7 @@ public:
         std::cout << "[系统] 车辆 " << license_plate << " 已交给代客泊车服务。\n";
     }
     ~Car() {
-        std::cout << "[系统] 车辆 " << license_plate << " 已被车主从泊车服务中取回。\n";
+        std::cout << "[系统] 车辆 " << license_plate << " 已离开代客泊车服务。\n";
     }
     void drive() const {
         std::cout << "--> 正在驾驶车辆 " << license_plate << "...\n";

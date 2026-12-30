@@ -1,6 +1,6 @@
-#ifndef MYMATH_H
-#define MYMATH_H
+#ifndef MY_ADD_H
+#define MY_ADD_H
 
 int add(int a, int b);
 
-#endif //MYMATH_H
+#endif //MY_ADD_H

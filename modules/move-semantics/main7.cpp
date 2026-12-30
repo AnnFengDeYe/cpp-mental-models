@@ -52,7 +52,7 @@ public:
 
     // 4. 移动赋值运算符 (高效的资源窃取)
     X& operator=(X&& other) noexcept {
-        std::cout << "Move assignment (cheap pointer swap)." << std::endl;
+//        std::cout << "Move assignment (cheap pointer swap)." << std::endl;
         if (this == &other) {
             return *this;
         }
@@ -82,7 +82,7 @@ int main() {
     auto end_move = std::chrono::high_resolution_clock::now();
     std::chrono::duration<double, std::milli> duration_move = end_move - start_move;
 
-    std::cout << "\nRESULT WITH COPY: Vector has " << images.size() << " objects." << std::endl;
+    std::cout << "\nRESULT WITH MOVE: Vector has " << images.size() << " objects." << std::endl;
     std::cout << "TIME TAKEN: " << duration_move.count() << " ms\n" << std::endl;
 
     return 0;

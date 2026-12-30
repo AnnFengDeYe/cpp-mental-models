@@ -21,12 +21,12 @@ void demonstrate_solution() {
         std::cout << "创建后 -> NodeA count: " << nodeA.use_count()
                   << ", NodeB count: " << nodeB.use_count() << "\n";
 
-        // 建立双向链接：1 -> 2 (强), 2 -> 1 (弱)
+        // 建立双向链接：A -> B (强), B -> A (弱)
         nodeA->next = nodeB;
         nodeB->prev = nodeA;
 
-        std::cout << "互相引用后 -> Node1 count: " << nodeA.use_count()
-                  << ", Node2 count: " << nodeB.use_count() << "\n";
+        std::cout << "互相引用后 -> NodeA count: " << nodeA.use_count()
+                  << ", NodeB count: " << nodeB.use_count() << "\n";
     }
 
     std::cout << "函数已结束，所有节点都应被成功销毁。\n";
